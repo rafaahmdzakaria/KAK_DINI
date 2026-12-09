@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <style>
+      body {
+        margin: 0;
+      }
+      [hidden] {
+        display: none !important;
+      }
+    </style>
+    <title>Kado Laut Ulang Tahun</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Outfit:wght@300;400;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="sea"></canvas><canvas id="fx"></canvas>
+    <nav>
+      <b id="brand"></b>
+      <div>
+        <a href="#top">Permukaan</a><a href="#kenangan">Kenangan</a
+        ><a href="#galeri">Galeri</a><a href="#surat">Surat</a
+        ><a href="#kue">Kue</a><a href="#harapan">Harapan</a>
+      </div>
+    </nav>
+    <main>
+      <section id="top">
+        <p>Ada pesan yang terbawa ombak, khusus untukmu</p>
+        <h1>Selamat Ulang Tahun,<br /><em id="hero"></em></h1>
+        <p>
+          Hari ini lautnya berkilau menandakan ada kenangan, foto,
+          dan sepucuk surat yang menunggumu di dasar laut.
+        </p>
+        <div class="row">
+          <a class="btn solid" href="#kenangan">Mulai menyelam ↓</a
+          ><a class="btn" href="#surat">Langsung ke surat</a>
+        </div>
+      </section>
+      <section id="kenangan">
+        <h2>Hal-hal yang <em>kuingat</em></h2>
+        <div class="memories" id="mem"></div>
+      </section>
+      <section id="galeri">
+        <h2>Galeri <em>kita</em></h2>
+        <p>Ketuk foto untuk memperbesar.</p>
+        <div class="gallery" id="grid"></div>
+      </section>
+      <section id="surat">
+        <h2>Surat dari <em>dasar laut</em></h2>
+        <button id="env" aria-label="Buka surat">
+          <span>Ketuk untuk membuka</span>
+        </button>
+        <div id="paper" hidden></div>
+      </section>
+      <section id="kue">
+        <h2>Buat <em>permintaan</em></h2>
+        <p id="cakemsg">
+          Pejamkan mata, ucapkan dalam hati, lalu tiup lilinnya.
+        </p>
+        <div id="cake">
+          <div class="candles">
+            <i class="candle"></i><i class="candle"></i><i class="candle"></i>
+          </div>
+          <div class="tier t"></div>
+          <div class="tier"></div>
+        </div>
+        <button class="solid" id="blow">Tiup lilin</button>
+      </section>
+      <section id="harapan">
+        <h2>Lepaskan <em>harapan</em></h2>
+        <p>Tulis satu harapan, lalu terbangkan sebagai lampion.</p>
+        <form class="row" id="wish">
+          <input
+            id="wishtext"
+            maxlength="60"
+            placeholder="Semoga tahun ini..."
+            aria-label="Harapanmu"
+            required
+          /><button class="solid">Terbangkan</button>
+        </form>
+      </section>
+    </main>
+    <footer>Dibuat dengan sepenuh hati</footer>
+    <button id="music" aria-label="Putar lagu" aria-pressed="false">
+      <span id="disc"><span></span></span>
+      <span id="arm"><i></i></span>
+    </button>
+    <div
+      id="lb"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-label="Foto kenangan"
+    >
+      <figure id="lbcard">
+        <div id="lbpic"></div>
+        <figcaption>
+          <small id="lbnum"></small>
+          <h3 id="lbtitle"></h3>
+          <p id="lbdesc"></p>
+        </figcaption>
+      </figure>
+      <div class="row">
+        <button id="prev">‹ Sebelumnya</button><button id="close">Tutup</button
+        ><button id="next">Berikutnya ›</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
