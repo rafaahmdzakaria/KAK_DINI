@@ -1,4 +1,0 @@
-Taruh fotomu di folder ini dengan nama 1.jpg, 2.jpg, 3.jpg, sampai 10.jpg (huruf kecil).
-Lagu: taruh file bernama lagu.mp3 di sebelah index.html.
-Nama, cerita, deskripsi foto, dan surat: buka script.js, cari "UBAH ISINYA DI SINI".
-Online: unggah seluruh folder ke Vercel, Netlify, atau GitHub Pages.
